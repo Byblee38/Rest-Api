@@ -1,0 +1,30 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700;800&display=swap");
+@import "tailwindcss";
+
+:root {
+	--bg: #0f0f13;
+	--surface: #18181f;
+	--surface-hover: #1e1e28;
+	--border: #2a2a38;
+	--accent: #7b61ff;
+	--accent-light: #9d87ff;
+	--accent-dim: #7b61ff22;
+	--success: #22d3a5;
+	--danger: #ff5f6d;
+	--text: #e8e8f0;
+	--text-muted: #8888aa;
+	--text-dim: #55556a;
+	--font-sans: "DM Sans", "Segoe UI", sans-serif;
+	--font-mono: ui-monospace, SFMono-Regular, SFMono-Regular, Menlo, monospace;
+}
+
+body {
+	font-family: var(--font-sans);
+	background-color: var(--bg);
+	color: var(--text);
+}
+
+* {
+	scrollbar-width: thin;
+	scrollbar-color: var(--border) transparent;
+}
